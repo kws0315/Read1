@@ -1,0 +1,69 @@
+.header {
+    height: 65px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px;
+    position: fixed;
+    top: 0;
+    left: 225px; /* 사이드바 오른쪽부터 시작 */
+    right: 0;
+    z-index: 10;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.logo {
+    color: #4f46e5; /* 파란색 강조 */
+    font-weight: bold;
+}
+
+.subtitle {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.divider {
+    color: #9ca3af;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #f3f4f6;
+    padding: 6px 10px;
+    border-radius: 12px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 13px;
+    width: 150px;
+}
+
+.icon {
+    cursor: pointer;
+    color: #6b7280;
+    transition: color 0.2s;
+}
+
+.icon:hover {
+    color: #4f46e5;
+}

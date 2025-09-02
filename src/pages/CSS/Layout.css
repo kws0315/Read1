@@ -1,0 +1,18 @@
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.layout-main {
+    margin-left: 225px; /* Sidebar 공간 */
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.layout-content {
+    margin-top: 65px; /* Header 공간 */
+    flex: 1;
+    background-color: #f9fafb;
+    padding: 20px;
+}
