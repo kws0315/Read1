@@ -1,5 +1,6 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
+import Sidebar from './components/Sidebar'; // 추가
 import HomePage from './pages/HomePage';
 import BacktestPage from './pages/BacktestPage';
 import LoginPage from './pages/LoginPage';
@@ -8,24 +9,28 @@ import CommunityPage from './pages/CommunityPage';
 import PostDetailPage from './pages/PostDetailPage';
 import ChatPage from './pages/ChatPage';
 import ErrorBoundary from './components/ErrorBoundary';
+import '../styles/figma-login.css';
 
 function App() {
   return (
     <ErrorBoundary>
       <Router>
-        <div className="App">
-          <Header />
-          <main>
-            <Routes>
-              <Route path="/" element={<HomePage />} />
-              <Route path="/backtest" element={<BacktestPage />} />
-              <Route path="/login" element={<LoginPage />} />
-              <Route path="/signup" element={<SignupPage />} />
-              <Route path="/community" element={<CommunityPage />} />
-              <Route path="/community/:id" element={<PostDetailPage />} />
-              <Route path="/chat" element={<ChatPage />} />
-            </Routes>
-          </main>
+        <div className="flex min-h-screen bg-[#f8f9fd]">
+          <Sidebar />
+          <div className="flex-1 flex flex-col ml-[225px]">
+            <Header />
+            <main className="flex-1">
+              <Routes>
+                <Route path="/" element={<HomePage />} />
+                <Route path="/backtest" element={<BacktestPage />} />
+                <Route path="/login" element={<LoginPage />} />
+                <Route path="/signup" element={<SignupPage />} />
+                <Route path="/community" element={<CommunityPage />} />
+                <Route path="/community/:id" element={<PostDetailPage />} />
+                <Route path="/chat" element={<ChatPage />} />
+              </Routes>
+            </main>
+          </div>
         </div>
       </Router>
     </ErrorBoundary>

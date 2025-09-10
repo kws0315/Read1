@@ -1,0 +1,10 @@
+/* filepath: frontend/src/styles/figma-login.css */
+.login-title {
+  font-family: 'DM_Sans-Bold', Helvetica, Arial, sans-serif;
+  font-size: 45px;
+  font-weight: bold;
+  color: #000;
+  text-align: center;
+  line-height: 28.2px;
+}
+/* ...기타 Figma 추출 스타일... */
